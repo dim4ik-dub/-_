@@ -1,0 +1,142 @@
+/* Блокова верстка та оформлення */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Шапка */
+header {
+    background: #222;
+    color: #fff;
+    padding: 20px 0;
+    border-bottom: 4px solid #e67e22;
+}
+
+.logo {
+    float: left;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav {
+    float: right;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+nav a.active {
+    color: #e67e22;
+}
+
+/* Стилі для зони логотипа */
+.logo-area {
+    float: left;
+    display: flex; 
+    align-items: center;
+}
+
+.logo-img {
+    height: 40px; 
+    width: auto;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+    vertical-align: middle;
+}
+
+/* Контент */
+main {
+    margin-top: 30px;
+    background: #fff;
+    padding: 40px;
+    min-height: 600px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.full-img {
+    width: 100%;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.img-grid img {
+    width: 48%;
+    float: left;
+    margin-right: 2%;
+    border-radius: 5px;
+}
+
+.side-img {
+    width: 300px;
+    float: right;
+    margin: 0 0 20px 20px;
+    border-radius: 5px;
+}
+
+.highlight-box {
+    background: #f4f4f4;
+    padding: 20px;
+    border-left: 5px solid #e67e22;
+    margin-top: 20px;
+}
+
+.video-box {
+    margin: 30px 0;
+}
+
+.video-text {
+    font-style: italic;
+    background: #eee;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+/* Підвал */
+footer {
+    background: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+footer a { color: #e67e22; }
+
+/* Очищення блоків */
+.container::after, .img-grid::after {
+    content: "";
+    display: table;
+    clear: both;
+}
